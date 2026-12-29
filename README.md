@@ -14,7 +14,7 @@ Loads the [AppsFlyer Web SDK](https://support.appsflyer.com/marketers/docs/integ
 | --- | --- | --- |
 | **Load the SDK** | Loads the SDK, which records the visit. Can also show Smart Banners and set the Customer User ID. | Initialization or All Pages, once per page |
 | **Send an event** | Sends a standard, custom or Data Layer event. | Your event triggers |
-| **Set the Customer User ID** | Links the visitor to your internal user ID. | Login and sign-up |
+| **Set the customer user ID** | Links the visitor to your internal user ID. | Login and sign-up |
 
 Event and user ID tags can fire before the SDK loads. Their calls wait in AppsFlyer's queue.
 

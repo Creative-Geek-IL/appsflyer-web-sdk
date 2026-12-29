@@ -15,18 +15,16 @@ ___INFO___
   "securityGroups": [],
   "displayName": "AppsFlyer Web SDK by Creative Geek",
   "categories": [
-    "ADVERTISING",
-    "ANALYTICS",
     "ATTRIBUTION",
-    "CONVERSIONS",
-    "MARKETING"
+    "ANALYTICS",
+    "ADVERTISING"
   ],
   "brand": {
     "id": "brand_dummy",
     "displayName": "Creative Geek",
     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAEeElEQVR4nO2bQUgUURjHX10N6lIdMz0WaRBFXapDeCnSDnUJyi5eiqQOdkqzk4LkoSIoSMFLEdYxCdFLeZG0KG9pdjBUaAPZ1nR1+/4jE9u2u87M+958A/v9YOvNIt/h/3vvm/dm2C2moSlnFDFUgDAqQBgVIIwKEEYFCKMChFEBwqgAYVSAMCpAGBUgjAoQRgUIowKEUQHCqABhVIAwKkAYFSCMChBGBQijAoRRAcKoAGFUgDAqQBgVIEziBOzYVmXqaqrN7Pyi+Tq/QN/YcfzAPrZaLhAXcPboYXOCQqqv3Uv/76dvNrgz8Mx00CcMqOHXs60VFyICMMuvN542l0+dNNW7d9E3/xMmtEtUp+PiBZZacRO7AASPsCChHEFCazx2xNxraS4ZvE+QWlLEJgAhvbzd5rWJIJQLDfKe3rjqCQhCuVrSxCIAoY90dXrBBaVUaGFFglK1koBzAbgZIrAw4YNioSH0sCJBsVpJwamAqIGBwtBQY+JBj7cCwlJYK0k4E2ATGCgMbaS701tNUSislSScCUDbCXqTLEZ+aNg1tdMnKvm1koYTAZipmLE2+KFhBWElYUVFxa+VRJwIQPiQYIMfWt/Na95Bywa/VhJhF4DgIcAWhNb3ZsTM9D+iKztQq2IEcMxYgNB+ptN00r1CV3agVsUIyL0epH/tQWh4sIatrC2oVRECuNoP6Ho+aNrOn6ORPRUjwHa7mE8/9X+OVgYqRgBX/wdD4xOm4dBBGtlTMQJGu+96b6A4GP34yWtpHKiACKiACCRVQMNQnxnbmaGRPWszKfPr8TiNeFABIUm0gKTehDkFZN/PmcyLzzTigVVAUrehnAJWhqfN7+EvNOKBVQBaRhIPYpwCMk/GTXY6RSMeWAUAzkcReJ9QV1NtbGETsJw1S50jNOCDXQDXfQACuB7GcQng7v+AXQBXG4IArsfRXAK42w9gFwA4tqMQgMMTx4riEMC9/fRxIoBjFfgC8Epy8mGP2V5VRd9Gg0OAi9kPnAgAr9pvec/zo+ILALbbW1sB2alFkxmYpBE/zgTgJfokvUzfQzM4CvkCgE1bsxGQSy2b9P0xk8tk6YofZwIA3maNUiuK0j4KBUAoJNRF2JZGFkDbTvT9te9LdOEGpwJAVAmFAkDUWpEExBA+cC4ARAmumACAmzLuL2FWQmgBMYUPYhEAwgZXSgBAO+qlA1rQ7WkYAesUembgg1lPBft7W2IT4NPatPEDjc1WQzkBPnhU0dvSvOmNPpAAmvV4yLby9htdxEfsAgBmcGvjxk+USoUXRIAP6rQ2nSm5usoJwC5nlR4xrLybdbbTKYeIgHwwi/Gjuvqavf9sM8MI8MG9ppHOHjgI1tdW/11lhQJwqkWryU4tODlchUFcQDEQIH5Wio8tkPJj66qZW0uLh12MRAqoJFSAMCpAGBUgjAoQRgUIowKEUQHCqABhVIAwKkAYFSCMChBGBQijAoRRAcKoAGFUgDAqQBgVIIwKEEYFCKMChFEBwqgAYVSAMCpAGBUgzB+QVc8fFZ/xIQAAAABJRU5ErkJggg=="
   },
-  "description": "Loads the AppsFlyer Web SDK, with optional Smart Banners and Advanced SDK Verification, sends events and sets the Customer User ID.",
+  "description": "Loads the AppsFlyer Web SDK, with optional Smart Banners and Advanced SDK Verification, sends events and sets the customer user ID. Documentation and support: https://github.com/Creative-Geek-IL/appsflyer-web-sdk",
   "containerContexts": [
     "WEB"
   ]
@@ -39,7 +37,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "SELECT",
     "name": "tagType",
-    "displayName": "Tag Type",
+    "displayName": "Tag type",
     "macrosInSelect": false,
     "selectItems": [
       {
@@ -52,7 +50,7 @@ ___TEMPLATE_PARAMETERS___
       },
       {
         "value": "setCustomerUserId",
-        "displayValue": "Set the Customer User ID"
+        "displayValue": "Set the customer user ID"
       }
     ],
     "simpleValueType": true,
@@ -63,7 +61,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "initGroup",
-    "displayName": "SDK Setup",
+    "displayName": "SDK setup",
     "groupStyle": "ZIPPY_OPEN",
     "subParams": [
       {
@@ -90,7 +88,7 @@ ___TEMPLATE_PARAMETERS___
           {
             "type": "TEXT",
             "name": "smartBannerKey",
-            "displayName": "Smart Banner Key",
+            "displayName": "Smart Banner key",
             "simpleValueType": true,
             "help": "In AppsFlyer, open \u003cb\u003eEngage\u003c/b\u003e \u0026gt; \u003cb\u003eWeb to App\u003c/b\u003e \u0026gt; \u003cb\u003eSmart Banners\u003c/b\u003e and copy the key.\u003cbr/\u003e\u003cbr/\u003eTo show banners on some pages only, use a variable that returns undefined on the others.",
             "valueValidators": [
@@ -120,13 +118,13 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "verificationGroup",
-    "displayName": "SDK Verification",
+    "displayName": "SDK verification",
     "groupStyle": "ZIPPY_OPEN",
     "subParams": [
       {
         "type": "RADIO",
         "name": "sdkVerification",
-        "displayName": "Advanced SDK Verification",
+        "displayName": "Advanced SDK verification",
         "radioItems": [
           {
             "value": "off",
@@ -157,7 +155,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "cspNonce",
-        "displayName": "CSP Nonce (optional)",
+        "displayName": "CSP nonce (optional)",
         "simpleValueType": true,
         "help": "Only for sites whose Content Security Policy uses a nonce. Select a variable that returns the nonce of the current page. The loader adds it to the SDK script.",
         "enablingConditions": [
@@ -180,7 +178,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "customerUserId",
-    "displayName": "Customer User ID",
+    "displayName": "Customer user ID",
     "simpleValueType": true,
     "help": "Your internal user ID, the same one your mobile apps send to AppsFlyer. Don\u0027t use an email address, phone number or other personal data. Empty values are not sent. Optional when loading the SDK.",
     "enablingConditions": [
@@ -205,7 +203,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "SELECT",
         "name": "eventNameSetup",
-        "displayName": "Event Name Setup Method",
+        "displayName": "Event name setup method",
         "macrosInSelect": false,
         "selectItems": [
           {
@@ -228,7 +226,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "SELECT",
         "name": "eventNameStandard",
-        "displayName": "Event Name",
+        "displayName": "Event name",
         "macrosInSelect": false,
         "selectItems": [
           {
@@ -294,7 +292,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "eventNameCustom",
-        "displayName": "Event Name",
+        "displayName": "Event name",
         "simpleValueType": true,
         "help": "Use the same names as in your mobile app.",
         "valueValidators": [
@@ -346,7 +344,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "TEXT",
         "name": "eventRevenueCurrency",
-        "displayName": "Revenue Currency",
+        "displayName": "Revenue currency",
         "simpleValueType": true,
         "help": "A 3-letter ISO 4217 code. AppsFlyer uses USD if it is empty.",
         "valueHint": "USD"
@@ -370,7 +368,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "eventValueGroup",
-    "displayName": "Event Parameters",
+    "displayName": "Event parameters",
     "groupStyle": "ZIPPY_CLOSED",
     "subParams": [
       {
@@ -381,7 +379,7 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "SELECT",
         "name": "eventValueFromVariable",
-        "displayName": "Load Parameters From Variable",
+        "displayName": "Load parameters from variable",
         "macrosInSelect": true,
         "selectItems": [],
         "simpleValueType": true,
@@ -394,7 +392,7 @@ ___TEMPLATE_PARAMETERS___
         "simpleTableColumns": [
           {
             "defaultValue": "",
-            "displayName": "Parameter Name",
+            "displayName": "Parameter name",
             "name": "name",
             "type": "TEXT",
             "isUnique": true,
@@ -406,7 +404,7 @@ ___TEMPLATE_PARAMETERS___
           },
           {
             "defaultValue": "",
-            "displayName": "Parameter Value",
+            "displayName": "Parameter value",
             "name": "value",
             "type": "TEXT"
           }
@@ -425,7 +423,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "consentGroup",
-    "displayName": "Consent Settings",
+    "displayName": "Consent settings",
     "groupStyle": "ZIPPY_OPEN_ON_PARAM",
     "subParams": [
       {
@@ -439,7 +437,7 @@ ___TEMPLATE_PARAMETERS___
           {
             "type": "SELECT",
             "name": "consentType",
-            "displayName": "Required Consent",
+            "displayName": "Required consent",
             "macrosInSelect": false,
             "selectItems": [
               {
