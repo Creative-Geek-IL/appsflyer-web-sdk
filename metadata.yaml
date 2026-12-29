@@ -1,5 +1,5 @@
 homepage: 'https://www.trackingchef.com/'
 documentation: 'https://github.com/Creative-Geek-IL/appsflyer-web-sdk'
 versions:
-  - sha: d8cdb24ed87754a60f08712ab8e340e68a37872b
+  - sha: 179b971e551845faa87803fff606ce96f41ab048
     changeNotes: First version.
